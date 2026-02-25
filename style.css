@@ -1,0 +1,17 @@
+/* Estilos para la imagen */
+#image {
+    transition: all 0.3s ease;
+}
+
+/* Estilos para los botones pastel */
+.btn-xsmall { background-color: #FFE599; color: #333; border: none; }
+.btn-small  { background-color: #A8C4E0; color: #333; border: none; }
+.btn-medium { background-color: #C8C8C8; color: #333; border: none; }
+.btn-large  { background-color: #A8D5A2; color: #333; border: none; }
+.btn-xlarge { background-color: #F4A9A8; color: #333; border: none; }
+
+.btn-xsmall:hover { background-color: #ffd966; color: #333; }
+.btn-small:hover  { background-color: #85afd4; color: #333; }
+.btn-medium:hover { background-color: #adadad; color: #333; }
+.btn-large:hover  { background-color: #82c47a; color: #333; }
+.btn-xlarge:hover { background-color: #f07e7d; color: #333; }
